@@ -1,20 +1,15 @@
 # -*- mode: python ; coding: utf-8 -*-
-# TeamsAutomator.spec — single-file build for distribution.
-# Run with: pyinstaller TeamsAutomator.spec
 
-import sys
-from PyInstaller.utils.hooks import collect_data_files, collect_submodules
+from PyInstaller.utils.hooks import collect_data_files
 
-# Collect all customtkinter assets (themes, images, fonts)
 ctk_datas = collect_data_files('customtkinter')
 
 a = Analysis(
     ['main.py'],
     pathex=['.'],
     binaries=[],
-    datas=ctk_datas,          # Only customtkinter assets — NO secret.key
+    datas=ctk_datas,
     hiddenimports=[
-        # pywinauto
         'pywinauto',
         'pywinauto.application',
         'pywinauto.keyboard',
@@ -26,16 +21,13 @@ a = Analysis(
         'pywinauto.controls.common_controls',
         'pywinauto.uia_element_info',
         'pywinauto.win32_element_info',
-        # COM / Windows
         'pythoncom',
         'pywintypes',
         'win32api',
         'win32con',
         'win32gui',
         'win32process',
-        # Database
         'peewee',
-        # UI
         'customtkinter',
         'packaging.version',
         'packaging.specifiers',
@@ -51,7 +43,6 @@ a = Analysis(
 
 pyz = PYZ(a.pure)
 
-# --onefile: merge everything into a single executable
 exe = EXE(
     pyz,
     a.scripts,
@@ -65,11 +56,10 @@ exe = EXE(
     upx=True,
     upx_exclude=[],
     runtime_tmpdir=None,
-    console=False,           # No console window (GUI only)
+    console=False,
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    # Optionally add an icon: icon='path/to/icon.ico'
 )

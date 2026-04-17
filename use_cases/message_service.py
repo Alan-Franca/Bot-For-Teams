@@ -3,6 +3,7 @@ from domain.entities import Message
 from adapters.repositories import MessageRepository
 from infrastructure.logger import logger
 
+
 class MessageService:
     def __init__(self, repository: MessageRepository):
         self.repository = repository
