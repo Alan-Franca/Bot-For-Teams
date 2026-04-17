@@ -1,0 +1,17 @@
+2026-03-31 16:45:27,907 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-31 16:45:29,031 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-31 16:45:29,595 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-31 16:45:29,595 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-31 16:45:29,616 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-31 16:45:29,616 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-31 16:46:01,304 | DEBUG | [FOOTPRINT] -> ContactService.add_contact | Name: João Matheus Farias
+2026-03-31 16:46:01,324 | DEBUG | [FOOTPRINT] -> ContactRepository.create | Creating contact: João Matheus Farias
+2026-03-31 16:46:01,339 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-31 16:46:01,339 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-31 16:46:12,512 | DEBUG | [FOOTPRINT] -> MessageService.add_message
+2026-03-31 16:46:12,512 | DEBUG | [FOOTPRINT] -> MessageRepository.create | Creating message
+2026-03-31 16:46:12,526 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-31 16:46:12,526 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-31 16:46:14,308 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-31 16:46:14,308 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-31 16:46:14,309 | WARNING | Tried to start bot but no contacts selected.

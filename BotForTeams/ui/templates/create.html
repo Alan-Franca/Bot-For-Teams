@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    .form-group {
+        margin-bottom: 15px;
+    }
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 500;
+    }
+    input[type="text"], input[type="datetime-local"], textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #8a8886;
+        border-radius: 4px;
+        font-family: inherit;
+    }
+    input:focus, textarea:focus {
+        outline: 2px solid var(--primary);
+        border-color: transparent;
+    }
+    .helper {
+        font-size: 0.8rem;
+        color: var(--text-sec);
+        margin-top: 4px;
+    }
+</style>
+
+<div class="card">
+    <h2>Nova Mensagem</h2>
+    <form action="/create" method="POST">
+        <div class="form-group">
+            <label>Destinatários</label>
+            <input type="text" name="recipients" placeholder="Nome Sobrenome" required>
+            <div class="helper">Digite o nome exato da pessoa no Teams. Para múltiplos, separe por vírgula (ainda experimental).</div>
+        </div>
+        
+        <div class="form-group">
+            <label>Data e Hora</label>
+            <input type="datetime-local" name="scheduled_time" required>
+        </div>
+
+        <div class="form-group">
+            <label>Mensagem</label>
+            <textarea name="content" rows="4" placeholder="Olá, tudo bem?" required></textarea>
+        </div>
+
+        <div style="text-align: right;">
+            <a href="/" class="btn" style="background: transparent; color: var(--text-sec);">Cancelar</a>
+            <button type="submit" class="btn">Agendar</button>
+        </div>
+    </form>
+</div>
+{% endblock %}

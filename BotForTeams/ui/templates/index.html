@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    .message-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        border-bottom: 1px solid #e1dfdd;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+    .message-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+    .status-badge {
+        font-size: 0.8rem;
+        padding: 4px 8px;
+        border-radius: 12px;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+    .status-PENDING { background: #fff4ce; color: #b16c02; }
+    .status-SENT { background: #dff6dd; color: #107c10; }
+    .status-FAILED { background: #fde7e9; color: #a80000; }
+
+    .msg-meta {
+        font-size: 0.85rem;
+        color: var(--text-sec);
+        margin-bottom: 4px;
+        display: block;
+    }
+    .msg-content {
+        margin-top: 5px;
+        white-space: pre-wrap;
+    }
+</style>
+
+<div class="card">
+    {% if messages|length == 0 %}
+        <p style="text-align: center; color: var(--text-sec);">Nenhuma mensagem agendada.</p>
+    {% else %}
+        {% for msg in messages %}
+        <div class="message-item">
+            <div>
+                <span class="status-badge status-{{ msg.status }}">{{ msg.status }}</span>
+                <span class="msg-meta">Para: <strong>{{ msg.recipients|join(', ') }}</strong> &bull; Em: {{ msg.scheduled_time }}</span>
+                
+                <div class="msg-content">{{ msg.content }}</div>
+            </div>
+            <div>
+                <a href="/delete/{{ msg.id }}" class="btn btn-danger" style="font-size: 0.8rem; padding: 5px 10px;" onclick="return confirm('Tem certeza?')">Excluir</a>
+            </div>
+        </div>
+        {% endfor %}
+    {% endif %}
+</div>
+{% endblock %}

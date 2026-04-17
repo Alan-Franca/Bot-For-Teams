@@ -1,0 +1,320 @@
+2026-03-17 13:58:04,103 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 13:58:04,235 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 13:58:04,929 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 13:58:04,929 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 13:58:04,965 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 13:58:04,965 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 13:58:49,541 | DEBUG | [FOOTPRINT] -> MessageService.add_message
+2026-03-17 13:58:49,542 | DEBUG | [FOOTPRINT] -> MessageRepository.create | Creating message
+2026-03-17 13:58:49,557 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 13:58:49,558 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 13:59:37,446 | DEBUG | [FOOTPRINT] -> ContactService.add_contact | Name: João Matheus Farias Alves 
+2026-03-17 13:59:37,450 | DEBUG | [FOOTPRINT] -> ContactRepository.create | Creating contact: João Matheus Farias Alves 
+2026-03-17 13:59:37,463 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 13:59:37,463 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 13:59:59,634 | DEBUG | [FOOTPRINT] -> ContactService.add_contact | Name: Marcelo Henrique Leite Santos
+2026-03-17 13:59:59,634 | DEBUG | [FOOTPRINT] -> ContactRepository.create | Creating contact: Marcelo Henrique Leite Santos
+2026-03-17 13:59:59,655 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 13:59:59,656 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:00:03,094 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:00:03,095 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:00:03,095 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:00:03,096 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:00:03,096 | INFO | Starting bot execution.
+2026-03-17 14:00:03,097 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:00:03,097 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.bring_to_front
+2026-03-17 14:00:03,367 | ERROR | Error during bot execution: [WinError -2147221008] CoInitialize não foi chamado
+2026-03-17 14:01:45,014 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:01:45,015 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:01:45,016 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:01:45,016 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:01:45,017 | INFO | Starting bot execution.
+2026-03-17 14:01:45,017 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:01:45,018 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.bring_to_front
+2026-03-17 14:01:45,022 | ERROR | Error during bot execution: [WinError -2147221008] CoInitialize não foi chamado
+2026-03-17 14:01:56,204 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:01:56,289 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:01:56,443 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:01:56,443 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:01:56,496 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:01:56,496 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:02:04,700 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:02:04,701 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:02:04,702 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:02:04,702 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:02:04,702 | INFO | Starting bot execution.
+2026-03-17 14:02:04,703 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:02:04,703 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.bring_to_front
+2026-03-17 14:02:09,258 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:02:09,258 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:02:15,084 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.type_and_send_message
+2026-03-17 14:02:18,039 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:02:18,040 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:02:23,888 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.type_and_send_message
+2026-03-17 14:02:26,845 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:10:03,845 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:10:03,846 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:10:03,847 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:10:03,847 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:10:03,847 | INFO | Starting bot execution.
+2026-03-17 14:10:03,848 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:10:03,848 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.bring_to_front
+2026-03-17 14:10:08,396 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:10:08,402 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:10:14,226 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.type_and_send_message
+2026-03-17 14:10:17,172 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:10:17,173 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:10:23,048 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.type_and_send_message
+2026-03-17 14:10:25,997 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:17:30,557 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:17:30,625 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:17:30,761 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:17:30,762 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:17:30,807 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:17:30,807 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:17:35,932 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:17:35,933 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:17:35,933 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:17:35,934 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:17:35,934 | INFO | Starting bot execution.
+2026-03-17 14:17:35,935 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:17:35,935 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.bring_to_front
+2026-03-17 14:17:42,074 | ERROR | Teams window not found. Please ensure Microsoft Teams is open.
+2026-03-17 14:17:42,074 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:17:42,074 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:17:51,647 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.type_and_send_message
+2026-03-17 14:17:54,589 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:17:54,590 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:18:04,207 | DEBUG | [FOOTPRINT] -> UiautomationTeamsDriver.type_and_send_message
+2026-03-17 14:18:07,154 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:21:53,526 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:21:54,233 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:21:54,375 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:21:54,375 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:21:54,426 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:21:54,427 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:22:04,880 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:22:04,880 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:22:04,881 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:22:04,881 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:22:04,882 | INFO | Starting bot execution.
+2026-03-17 14:22:04,882 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:22:04,884 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 14:22:10,097 | ERROR | Failed to bring Teams to front: {'title_re': '.*Microsoft Teams.*', 'backend': 'uia', 'process': 14448}
+2026-03-17 14:22:10,097 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:22:10,097 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:22:15,133 | ERROR | Fail searching contact: {'title_re': '.*Microsoft Teams.*', 'backend': 'uia', 'process': 14448}
+2026-03-17 14:22:15,133 | WARNING | Failed to find or select contact: João Matheus Farias Alves 
+2026-03-17 14:22:15,134 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:22:15,134 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:22:20,198 | ERROR | Fail searching contact: {'title_re': '.*Microsoft Teams.*', 'backend': 'uia', 'process': 14448}
+2026-03-17 14:22:20,198 | WARNING | Failed to find or select contact: Marcelo Henrique Leite Santos
+2026-03-17 14:22:20,198 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:29:23,960 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:29:24,175 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:29:24,306 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:29:24,306 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:29:24,351 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:29:24,351 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:29:30,925 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:29:30,926 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:29:30,926 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:29:30,927 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:29:30,927 | INFO | Starting bot execution.
+2026-03-17 14:29:30,928 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:29:30,929 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 14:29:34,025 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 14:29:34,025 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:29:34,026 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:29:42,450 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:29:44,431 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:29:44,431 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:29:53,022 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:29:55,062 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:38:08,338 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:38:08,576 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:38:08,714 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:38:08,715 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:38:08,764 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:38:08,764 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:38:12,707 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:38:12,707 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:38:12,708 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:38:12,708 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:38:12,708 | INFO | Starting bot execution.
+2026-03-17 14:38:12,709 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:38:12,711 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 14:38:15,804 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 14:38:15,805 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:38:15,805 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:38:25,881 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:38:27,928 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:38:27,929 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:38:38,105 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:38:40,111 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:40:36,476 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:40:36,703 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:40:37,106 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:40:37,106 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:40:37,154 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:40:37,154 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:40:41,204 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:40:41,205 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:40:41,205 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:40:41,205 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:40:41,206 | INFO | Starting bot execution.
+2026-03-17 14:40:41,207 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:40:41,208 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 14:40:44,297 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 14:40:44,297 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:40:44,298 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:40:54,382 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:40:57,062 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:40:57,062 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:41:07,283 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:41:09,963 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 14:45:27,617 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 14:45:27,834 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 14:45:27,965 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:45:27,965 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:45:28,011 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:45:28,011 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:45:31,106 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 14:45:31,106 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 14:45:31,107 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 14:45:31,107 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 14:45:31,108 | INFO | Starting bot execution.
+2026-03-17 14:45:31,108 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 14:45:31,110 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 14:45:34,201 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 14:45:34,201 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 14:45:34,201 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 14:45:44,380 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:45:46,953 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 14:45:46,953 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 14:45:57,300 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 14:45:59,871 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 15:04:23,173 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 15:04:23,409 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 15:04:23,550 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:04:23,551 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:04:23,600 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:04:23,600 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:04:48,025 | DEBUG | [FOOTPRINT] -> MessageService.update_message | ID: 1
+2026-03-17 15:04:48,025 | DEBUG | [FOOTPRINT] -> MessageRepository.update | ID: 1
+2026-03-17 15:04:48,049 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:04:48,050 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:04:53,052 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:04:53,052 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:04:53,053 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:04:53,053 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:04:53,053 | INFO | Starting bot execution.
+2026-03-17 15:04:53,054 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 15:04:53,055 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 15:04:56,153 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 15:04:56,153 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 15:04:56,153 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 15:05:06,335 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:05:08,454 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 15:05:08,454 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 15:05:18,915 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:05:21,034 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 15:19:13,102 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 15:19:13,317 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 15:19:13,450 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:19:13,450 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:19:13,495 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:19:13,495 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:19:30,515 | DEBUG | [FOOTPRINT] -> MessageService.update_message | ID: 1
+2026-03-17 15:19:30,516 | DEBUG | [FOOTPRINT] -> MessageRepository.update | ID: 1
+2026-03-17 15:19:30,536 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:19:30,536 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:19:44,804 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:19:44,805 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:19:44,806 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:19:44,806 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:19:44,806 | INFO | Starting bot execution.
+2026-03-17 15:19:44,807 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 2 contacts and 1 messages.
+2026-03-17 15:19:44,809 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 15:19:47,897 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 15:19:47,897 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 15:19:47,897 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 15:19:58,074 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:20:00,568 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 15:20:00,568 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 15:20:10,940 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:20:13,285 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 15:54:44,600 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 15:54:44,852 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 15:54:45,008 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:54:45,008 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:54:45,062 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:54:45,062 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:54:57,198 | DEBUG | [FOOTPRINT] -> MessageService.update_message | ID: 1
+2026-03-17 15:54:57,198 | DEBUG | [FOOTPRINT] -> MessageRepository.update | ID: 1
+2026-03-17 15:54:57,226 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:54:57,227 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:55:22,507 | DEBUG | [FOOTPRINT] -> ContactService.add_contact | Name: Ana Beatriz Barbosa de Souza
+2026-03-17 15:55:22,507 | DEBUG | [FOOTPRINT] -> ContactRepository.create | Creating contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:55:22,542 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:55:22,543 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:55:26,833 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:55:26,833 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:55:26,834 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:55:26,835 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:55:26,835 | INFO | Starting bot execution.
+2026-03-17 15:55:26,836 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 3 contacts and 1 messages.
+2026-03-17 15:55:26,837 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 15:55:29,937 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 15:55:29,937 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 15:55:29,938 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 15:55:40,117 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:55:41,931 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 15:55:41,952 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 15:55:49,249 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:55:49,249 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:55:49,250 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:55:49,250 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:55:49,250 | INFO | Starting bot execution.
+2026-03-17 15:55:49,251 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 3 contacts and 1 messages.
+2026-03-17 15:55:49,251 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 15:55:52,295 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 15:55:52,295 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 15:55:52,296 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 15:55:52,297 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:55:54,101 | INFO | Processing contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:55:54,102 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:56:02,487 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:56:04,296 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 15:56:04,296 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 15:56:04,561 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:56:06,377 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 15:56:14,846 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:56:16,661 | INFO | Processing contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:56:16,662 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:56:27,062 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:56:28,901 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
+2026-03-17 15:56:48,351 | DEBUG | [FOOTPRINT] -> Main | Initializing database
+2026-03-17 15:56:48,593 | DEBUG | [FOOTPRINT] -> Main | Starting UI
+2026-03-17 15:56:48,735 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:56:48,736 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:56:48,785 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:56:48,786 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:56:55,415 | DEBUG | [FOOTPRINT] -> ContactService.get_all_contacts
+2026-03-17 15:56:55,415 | DEBUG | [FOOTPRINT] -> ContactRepository.get_all
+2026-03-17 15:56:55,416 | DEBUG | [FOOTPRINT] -> MessageService.get_all_messages
+2026-03-17 15:56:55,416 | DEBUG | [FOOTPRINT] -> MessageRepository.get_all
+2026-03-17 15:56:55,416 | INFO | Starting bot execution.
+2026-03-17 15:56:55,417 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Starting bot for 3 contacts and 1 messages.
+2026-03-17 15:56:55,418 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.bring_to_front
+2026-03-17 15:56:58,516 | INFO | Successfully asked OS to bring Teams to foreground.
+2026-03-17 15:56:58,516 | INFO | Processing contact: João Matheus Farias Alves 
+2026-03-17 15:56:58,516 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: João Matheus Farias Alves 
+2026-03-17 15:57:08,725 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:57:10,532 | INFO | Processing contact: Marcelo Henrique Leite Santos
+2026-03-17 15:57:10,533 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Marcelo Henrique Leite Santos
+2026-03-17 15:57:21,010 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:57:22,820 | INFO | Processing contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:57:22,821 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.search_and_select_contact | Contact: Ana Beatriz Barbosa de Souza
+2026-03-17 15:57:33,257 | DEBUG | [FOOTPRINT] -> PywinautoTeamsDriver.type_and_send_message
+2026-03-17 15:57:35,065 | DEBUG | [FOOTPRINT] -> BotService.run_automation | Finished execution successfully.
